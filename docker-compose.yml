@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  # Banco de dados PostgreSQL
+  postgres:
+    image: postgres:16-alpine
+    container_name: booking_postgres
+    restart: always
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: booking_system
+    volumes:
+      # Persiste os dados mesmo se o container for removido
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:

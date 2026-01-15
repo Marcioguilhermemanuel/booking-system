@@ -1,0 +1,37 @@
+# Dependências
+node_modules/
+
+# Arquivos de build
+dist/
+build/
+
+# Variáveis de ambiente
+.env
+.env.local
+.env.production
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Drizzle
+.drizzle/
+
+# Testes
+coverage/
+
+# Temporários
+*.tmp
+.cache/
